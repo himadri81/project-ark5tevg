@@ -6,7 +6,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch 'main', url:'https://github.com/himadri81/project-ark5tevg'
+                git branch: 'main', url:'https://github.com/himadri81/project-ark5tevg'
             }
         }
         stage('Build Docker image') {
