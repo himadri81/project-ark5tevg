@@ -1,7 +1,7 @@
 pipeline {
     agent any
     environment {
-        IMAGE_NAME = 'himadri81/project-ark5tevg'
+        IMAGE_NAME = 'himadri25/project-ark5tevg'
     }
     stages {
         stage('Checkout') {
